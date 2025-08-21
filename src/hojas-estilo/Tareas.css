@@ -1,8 +1,10 @@
+/* Tareas.css */
+
 .tarea-contenedor {
-  width: 500px;
+  width: 100%; 
   min-height: 65px;
   background-color: #1d1499;
-  margin: 5px 0;
+  margin: 0;
   padding: 8px 15px 8px 20px;
   display: flex;
   justify-content: space-between;
@@ -12,23 +14,17 @@
   cursor: pointer;
 }
 
-/* Colores usando pseudoclases*/
-
 .tarea-contenedor:nth-child(3n + 1) {
-  /*cada 3 elementos se repite ese color*/
   background-color: #0f0a4f;
 }
-
 .tarea-contenedor:nth-child(3n + 2) {
   background-color: #665cf0;
 }
-
 .tarea-contenedor:nth-child(3n + 3) {
   background-color: #1d1499;
 }
 
 /* Texto */
-
 .tarea-texto {
   width: 100%;
   height: 100%;
@@ -39,18 +35,24 @@
 }
 
 /* Icono */
-
 .tarea-icono {
   width: 20px;
   height: 20px;
-  margin: 5px;
+  margin-left: 10px; 
+  flex-shrink: 0; /* Evita que el icono se encoja si el texto es largo */
 }
 
 /* Tarea Completada */
-
 .tarea-contenedor.completada {
   background-color: #546e91;
   text-decoration: line-through;
   color: white;
   opacity: 0.9;
+}
+
+/* --- Media Query para pantallas pequeñas --- */
+@media screen and (max-width: 600px) {
+  .tarea-texto {
+    font-size: 16px;
+  }
 }

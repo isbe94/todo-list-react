@@ -1,35 +1,43 @@
-/* Estructura Principal */
+/* TareaFormulario.css */
 
 .tarea-formulario {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    justify-content: center;     
-  }
-  
-  /* Campo de Texto */
-  
-  .tarea-input {
-    width: 350px;
-    font-size: 18px;
-    background-color: white;
-    padding: 14px 32px 14px 16px;
-    border-radius: 4px 0 0 4px;
-    border: 2px solid #0f0a4f;
-    outline: none;
-  }
-  
-  /* Boton Agregar Tarea */
-  
+  display: flex;
+  width: 100%;
+}
+
+/* Campo de Texto */
+.tarea-input {
+  flex-grow: 1; /* Permite que el input crezca y ocupe el espacio sobrante */
+  min-width: 100px; 
+  font-size: 18px;
+  background-color: white;
+  padding: 14px 16px;
+  border-radius: 4px 0 0 4px;
+  border: 2px solid #0f0a4f;
+  outline: none;
+}
+
+/* Botón Agregar Tarea */
+.tarea-boton {
+  padding: 14px 20px; 
+  font-size: 18px;
+  font-family: Roboto, sans-serif;
+  border: 2px solid #0f0a4f; 
+  border-left: none; 
+  border-radius: 0 4px 4px 0;
+  cursor: pointer;
+  outline: none;
+  background: #0f0a4f;
+  color: #fff;
+  text-transform: capitalize;
+}
+
+/* --- Media Query para pantallas pequeñas --- */
+@media screen and (max-width: 600px) {
+  .tarea-input,
   .tarea-boton {
-    padding: 16px;
-    font-size: 18px;
-    font-family: Roboto, sans-serif;
-    border: none;
-    border-radius: 0 4px 4px 0;
-    cursor: pointer;
-    outline: none;
-    background: #0f0a4f;
-    color: #fff;
-    text-transform: capitalize;
+    font-size: 16px;
+    padding-top: 12px;
+    padding-bottom: 12px;
   }
+}

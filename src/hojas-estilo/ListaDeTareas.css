@@ -1,6 +1,10 @@
+/* ListaDeTareas.css */
+
 .tareas-lista-contenedor {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    margin-top: 15px;
-  }
+  display: flex;
+  flex-direction: column; /* Apila las tareas verticalmente */
+  align-items: center; 
+  justify-content: flex-start;
+  margin-top: 15px;
+  gap: 10px; /* Añade espacio entre cada tarea */
+}
